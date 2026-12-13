@@ -1,5 +1,7 @@
 # ComfyUI-AILabel (prototype)
 
+[![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/strazpent)
+
 Three ComfyUI nodes that label AI-made pictures so they can be recognised
 later, even after re-saving, resizing or cropping. Built on the `ailabel` kit
 (bundled in the `ailabel/` folder here).
@@ -71,6 +73,10 @@ content ID, including copies saved by the built-in Save Image node.
 Known limits: rotation erases both hidden marks. On 512 px pictures, crops that
 keep less than about 60% of each side often lose the mark on flat, simple art;
 on 1024 px pictures crops down to about a third of each side still read.
+
+## Support
+
+AI Image Label is free and open source. If it helps you, you can support it at [ko-fi.com/strazpent](https://ko-fi.com/strazpent).
 
 ## License
 

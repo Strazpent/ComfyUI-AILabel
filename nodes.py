@@ -18,6 +18,7 @@ from PIL.PngImagePlugin import PngInfo
 from .ailabel import core, credentials, fingerprint, tilemark, visible, watermark
 
 CATEGORY = "AI label"
+SUPPORT = " Free and open source. Support it at ko-fi.com/strazpent"
 CORNERS = list(visible.CORNERS)
 
 
@@ -69,7 +70,7 @@ class AILabelMark:
     RETURN_NAMES = ("images", "content_ids")
     FUNCTION = "mark"
     CATEGORY = CATEGORY
-    DESCRIPTION = "Hides an AI label code in each picture, so it can be checked later even after re-saving, resizing or cropping."
+    DESCRIPTION = "Hides an AI label code in each picture, so it can be checked later even after re-saving, resizing or cropping." + SUPPORT
 
     def mark(self, images, add_badge, badge_text, badge_corner, mark_strength, crop_mark_strength, key=""):
         key = _key(key)
@@ -113,7 +114,7 @@ class AILabelSave:
     FUNCTION = "save"
     OUTPUT_NODE = True
     CATEGORY = CATEGORY
-    DESCRIPTION = "Saves pictures with a signed record saying they were made by AI (C2PA Content Credentials)."
+    DESCRIPTION = "Saves pictures with a signed record saying they were made by AI (C2PA Content Credentials)." + SUPPORT
 
     def save(self, images, filename_prefix, file_format, model_name, app_name, content_ids=None,
              certificate_chain="", private_key="", log_file="", prompt=None, extra_pnginfo=None):
@@ -174,7 +175,7 @@ class AILabelCheck:
     FUNCTION = "check"
     OUTPUT_NODE = True
     CATEGORY = CATEGORY
-    DESCRIPTION = "Checks a picture for the hidden AI label. Content Credentials are lost when ComfyUI loads a picture, so only the hidden marks are read here."
+    DESCRIPTION = "Checks a picture for the hidden AI label. Content Credentials are lost when ComfyUI loads a picture, so only the hidden marks are read here." + SUPPORT
 
     def check(self, image, key=""):
         key = _key(key)
